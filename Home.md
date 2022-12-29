@@ -1,5 +1,6 @@
 Welcome to the bingo wiki!
 
-# [[Use Cases]]
+# [[Cheatsheet]]
 # [[Planning]]
 # [[Research]]
+# [[Use Cases]]
