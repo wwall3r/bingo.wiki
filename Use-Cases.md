@@ -1,3 +1,9 @@
+# Roles
+- anon: An unauthenticated user
+- player: An authenticated user
+- director: manages a game instance.
+- admin: a bingo maintainer and administrator with full control of all APIs and data
+
 # Use Cases
 
 ## anon
