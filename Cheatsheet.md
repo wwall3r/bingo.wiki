@@ -5,20 +5,42 @@ Supabase is a value add to a postgresql data store.
 * **Usage**: There are a couple of ways to install supabase. If you are installing supabase locally to node with `npx` then all `supabase` command need to be prefixed with `npx` e.g., `npx supabase start`. If you installed directly with an '.deb' file or with `brew` then call the `supabase` commands as described.
 
 
-# Starting the application
+# The application
+## Updating the baseline
+1. `supabase stop` Ensure supabase is stopped
+1. Upgrade supabase cli to latest: probably via `brew upgrade` or `npm install supabase`
+1. Update node to latest lts: `nvm install --lts`
+1. `corepack enable` (enable `pnpm` and `yarn` binaries delivered with node)
+1. `pnpm i`
 
+## Starting the application
 1. `supabase start` start the database
-   * Note: The seed data needs to be reloaded each time. The migrations only create the base tables.
-1. `supabase db reset` recreates the database
+
+1. Update `.env` with the keys from the output of `supabase start`
+   ```
+   PUBLIC_SUPABASE_URL=http://localhost:54321
+   PUBLIC_SUPABASE_ANON_KEY=<captured from `supabase start`>
+   PGHOST=localhost
+   PGPORT=54322
+   PGDATABASE=postgres
+   PGUSER=postgres
+   PGPASSWORD=<...>
+   ```
 1. `scripts/data.sh load` loads the seed data. Requires PGHOST, PGPORT, PGDATABASE, PGUSER, PGPASSWORD in .env
-   1. Alternatively: `psql 'postgresql://postgres:postgres@localhost:54322/postgres' < supabase/seed_data/data.sql` load the seed data. Use [postgresql-client](https://www.postgresql.org/download/linux/ubuntu/)
+   * Note: The seed data needs to be reloaded each time. The migrations only create the base tables.
+   * Alternatively: `psql 'postgresql://postgres:postgres@localhost:54322/postgres' < supabase/seed_data/data.sql` load the seed data. Use 
 1. `pnpm dev` to start the application
+
+## Reload the data
+1. `supabase db reset` recreates the database
+[postgresql-client](https://www.postgresql.org/download/linux/ubuntu/)
+1. `scripts/data.sh load` loads the seed data.
+
+# Users
 1. Test users - Password is `password`
    1. admin@email.com
    1. joe@email.com
    1. jane@email.com
-
-
 
 ## local developer locations
 
