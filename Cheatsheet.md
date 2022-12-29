@@ -49,6 +49,10 @@ Supabase is a value add to a postgresql data store.
 
 # Database
 
+## schemas
+* **public** Bingo schema that contains the user data
+* **system** Bingo schema that the permissions for a user that is only accessible by the system
+* **auth**   Supabase schema that controls users. There are some triggers that get added to some elements in this schema.
 ## navigation
 
 - `\?` : help
