@@ -18,6 +18,7 @@
 - can approve/CRUD a category
 - can approve/CRUD objectives to a category
 
+
 ## director
 
 - creates a game instance
@@ -29,6 +30,7 @@
   - can find players or do they have to know e-mail addresses?
 - can view all board instances for their game instances
 - can promote players to directors for a game instance
+- can generate the invite link
 
 ## players
 
