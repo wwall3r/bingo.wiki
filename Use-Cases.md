@@ -10,6 +10,7 @@
 
 - Visit the site and see options/overview
 - Signup / Signin
+- anon receives a game link, what can they see ? 
 
 ## admin
 
