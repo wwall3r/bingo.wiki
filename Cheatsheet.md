@@ -39,6 +39,15 @@ Supabase is a value add to a postgresql data store.
 - Commit the changes `supabase db commit 'migration_name'`
 - Dump the data `scripts/data.sh dump`
 
+## logs
+```bash
+# Follow the docker log
+docker logs -f supabase_db_bingo
+
+# Tail the postgres log inside of the container. The log rotates by the hour so you need to use a `*` wildcard so you have to start a shell in the container and then run the command.
+docker exec -t supabase_db_bingo sh -c "tail -f /var/log/postgresql/*"
+```
+
 
 
 
