@@ -1,0 +1,35 @@
+# Use Cases
+
+## anon
+
+- Visit the site and see options/overview
+- Signup / Signin
+
+## admin
+
+- can disable players
+- can approve/CRUD a category
+- can approve/CRUD objectives to a category
+
+## director
+
+- creates a game instance
+- selects a board size
+- selects the category and filters objectives appropriate for the game instance
+- invites players or anonymous
+  - This may be a backend workflow which doesn't care. It either adds an existing player or sends an invitation
+  - consider security ramifications of revealing information)
+  - can find players or do they have to know e-mail addresses?
+- can view all board instances for their game instances
+- can promote players to directors for a game instance
+
+## players
+
+- have an alias / profile
+- view their board instances
+- send a link to their board
+- view others boards in a game instance
+- see updates to the game feed (assume no secret states)
+- proposes categories and objectives
+- update their board with a 'completion' of an objective
+- list games they are members of
