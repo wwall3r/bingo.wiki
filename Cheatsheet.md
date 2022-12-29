@@ -1,0 +1,44 @@
+# [supabase](https://github.com/supabase/)
+Supabase is a value add to a postgresql data store. 
+* There are multiple repositories for [Supabase|https://github.com/supabase/]
+* https://github.com/supabase/cli has the instructions to install the `supabase` command.
+* **Usage**: There are a couple of ways to install supabase. If you are installing supabase locally to node with `npx` then all `supabase` command need to be prefixed with `npx` e.g., `npx supabase start`. If you installed directly with an '.deb' file or with `brew` then call the `supabase` commands as described.
+
+
+# Starting the application
+
+1. `supabase start` start the database
+   * Note: The seed data needs to be reloaded each time. The migrations only create the base tables.
+1. `supabase db reset` recreates the database
+1. `scripts/data.sh load` loads the seed data. Requires PGHOST, PGPORT, PGDATABASE, PGUSER, PGPASSWORD in .env
+   1. Alternatively: `psql 'postgresql://postgres:postgres@localhost:54322/postgres' < supabase/seed_data/data.sql` load the seed data. Use [postgresql-client](https://www.postgresql.org/download/linux/ubuntu/)
+1. `pnpm dev` to start the application
+1. Test users - Password is `password`
+   1. admin@email.com
+   1. joe@email.com
+   1. jane@email.com
+
+
+
+## local developer locations
+
+1. [supabase](http://localhost:54323/project/default)
+1. [app](http://localhost:5173)
+
+# Database
+
+## navigation
+
+- `\?` : help
+- `\dt` : list tables, views, sequences
+- `SET search_path TO auth;` : set schema to auth
+- `\dn` : list schemas
+
+## databackup
+
+- Commit the changes `supabase db commit 'migration_name'`
+- Dump the data `scripts/data.sh dump`
+
+
+
+
