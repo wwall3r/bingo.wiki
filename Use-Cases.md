@@ -4,6 +4,15 @@
 - director: manages a game instance.
 - admin: a bingo maintainer and administrator with full control of all APIs and data
 
+# Database Roles
+- viewer: A system user that can read public information.
+- editor: A system user that can permissions to perform limited inserts and updates to the core system.
+- admin: A system user that can perform all operations on the system.
+- owner (director): A game user that has full control over the editable items in a game
+- keeper (director): A game user that assists the owner in editing items related to a game (except for changing the owner)
+- player: A game user with minimum privileges
+
+
 # Use Cases
 
 ## anon
