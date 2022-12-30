@@ -4,4 +4,5 @@
 
 # Database Schema
 Generated using DBeaver
-![Public Schema](file:///home/jason/public_schema.png)
+
+![Public Schema](./public_schema.png)
