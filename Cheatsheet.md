@@ -5,7 +5,7 @@ Supabase is a value add to a postgresql data store.
 * **Usage**: There are a couple of ways to install supabase. If you are installing supabase locally to node with `npx` then all `supabase` command need to be prefixed with `npx` e.g., `npx supabase start`. If you installed directly with an '.deb' file or with `brew` then call the `supabase` commands as described.
 
 
-# The application
+# The Bingo application
 ## Updating the baseline
 1. `supabase stop` Ensure supabase is stopped
 1. Upgrade supabase cli to latest: probably via `brew upgrade` or `npm install supabase`
@@ -74,6 +74,11 @@ docker logs -f supabase_db_bingo
 docker exec -t supabase_db_bingo sh -c "tail -f /var/log/postgresql/*"
 ```
 
-
+# Trivia
+* Checkout and modify the wiki outside of github.com
+  ```bash
+  git clone https://github.com/wwall3r/bingo.wiki.git
+  git clone git@github.com:wwall3r/bingo.wiki.git
+  ```
 
 
