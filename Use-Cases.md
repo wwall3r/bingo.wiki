@@ -3,6 +3,7 @@
 - player: An authenticated user
 - director: manages a game instance.
 - admin: a bingo maintainer and administrator with full control of all APIs and data
+- system: An automated process in the Bingo application
 
 # Database Roles
 - viewer: A system user that can read public information.
@@ -51,3 +52,6 @@
 - proposes categories and objectives
 - update their board with a 'completion' of an objective
 - list games they are members of
+
+## system
+- generate a feed of activity for a game
