@@ -17,20 +17,19 @@
 # Use Cases
 
 ## anon
-
 - Visit the site and see options/overview
 - Signup / Signin
 - anon receives a game link, what can they see ? 
 
-## admin
+## editor
+- creates - Game Packs (sets of objectives)
 
+## admin
 - can disable players
 - can approve/CRUD a category
 - can approve/CRUD objectives to a category
 
-
 ## director
-
 - creates a game instance
 - selects a board size
 - selects the category and filters objectives appropriate for the game instance
@@ -43,9 +42,8 @@
 - can generate the invite link
 
 ## players
-
 - have an alias / profile
-- view their board instances
+- view their game card instances
 - send a link to their board
 - view others boards in a game instance
 - see updates to the game feed (assume no secret states)
