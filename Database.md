@@ -1,4 +1,10 @@
-### objectives
+# Schema
+
+Generated using DBeaver
+![Public Schema](./public_schema.png)
+
+# Tables
+## objectives
 
 Objectives are the data that describe something that needs to be completed.
 
@@ -9,7 +15,7 @@ Objectives are the data that describe something that needs to be completed.
 - created_at
 - updated_at
 
-### completions
+## completions
 
 Completions are the state of a board that maintain what objectives have been completed
 
@@ -20,12 +26,12 @@ Completions are the state of a board that maintain what objectives have been com
 - created_at
 - updated_at
 
-### tags
+## tags
 
 - id
 - label
 
-### games
+## games
 
 - id
 - label
@@ -38,7 +44,7 @@ Completions are the state of a board that maintain what objectives have been com
 - created_at
 - updated_at
 
-### boards
+## boards
 
 A board is an instance for a game. A user owns a board and has full permissions. Other users can read the board.
 
@@ -59,7 +65,7 @@ _board_completions_
 - completion_id
 - board_id
 
-### feeds
+## feeds
 
 - id
 - user_id
