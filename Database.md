@@ -4,78 +4,54 @@ Generated using DBeaver
 ![Public Schema](./public_schema.png)
 
 # Tables
-## objectives
-
-Objectives are the data that describe something that needs to be completed.
-
-- id
-- label
-- description
-- 1\*\*n tags
-- created_at
-- updated_at
-
-## completions
-
-Completions are the state of a board that maintain what objectives have been completed
-
-- id
-- objective_id
-- state -- enumeration [incomplete|complete|in progress]?
-- notes -- user defined description
-- created_at
-- updated_at
-
-## tags
-
-- id
-- label
-
-## games
-
-- id
-- label
-- description
-- board_size
-- 1\*\*n users -- the audience...those that can view or play the game. Consider that this association table may be where the user's role is defined.
-- 1\*\*n boards -- A game owns its boards. When a game is deleted/expired it should delete the boards
-- 1\*\*n objectives -- A game can have more objectives than board spaces to allow players to have different boards
-- expires_at -- expiration indicates when a game is to be finished. There should probably be a one year limit on games. They can then be removed at some time + expires_at
-- created_at
-- updated_at
 
 ## boards
+A user's instance of a game. A board has randomly selected options from the game's objectives.
+* FOREIGN KEY from user_id to user_profiles.id to get the display name.
 
-A board is an instance for a game. A user owns a board and has full permissions. Other users can read the board.
+## boards_completions
+Association table between tables boards and completions.
 
-_board_
+## completion_states
+The states allowed for completions. Enumeration values.
 
-- id
-- user_id -- owner
-- created_at
-- updated_at
+## completions
+The state of an objective for a user's board.
+* FOREIGN KEY from state to completion_states.label for enumeration mapping
+* FOREIGN KEY from objective_id to objectives.id for the label and description.
 
-_game_board_
 
-- game_id
-- board_id
+## games
+The game instance. A user creates a game and specifies the objectives and invites users.
 
-_board_completions_
+## games_boards
+Association table between tables games and boards. 
 
-- completion_id
-- board_id
+## games_objectives
+Association table between tables games and objectives.
 
-## feeds
+## games_users
+The audience of a game. Those that are able to create of view boards.
+* FOREIGN KEY role_id to roles to get the user's roles for the game.
+* FOREIGN KEY user_id to user_profiles to add a user to the game.
 
-- id
-- user_id
-- message
-- created_at
-- updated_at
+## objectives
+Objectives describe something that needs to be completed on a board for a game.
 
-_feeds_games_
+## roles
+Contains all the role definition in the system.
 
-- game_id
-- feed_id
+## tags
+Provides a means for categorizing objectives with a simple label.
 
-A board has a randomly selected options from the category
+## tags_objectives
+Association table between tables tags and objectives.
+
+## user_profiles
+A user's public information.
+* FOREIGN KEY role_id to roles.id to get the user's system role.
+* id maps to the security schema users.id - When a new user is created a default user_profile is created.
+
+
+
+
