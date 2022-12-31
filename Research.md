@@ -8,5 +8,5 @@
 3. Native psql connection? This is listed in the docs.
 
 # Developer notebooks
-## [[Issue #7]] - Objective Sets or How to add objective to a game.
+## [[Issue #7]] - Objective Packs or How to add objective to a game.
 
