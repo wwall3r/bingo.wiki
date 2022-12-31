@@ -2,12 +2,12 @@
 
 I don't like overloading the term 'set' as that has specific meaning in computer science. However, in this case it is consistent. The objectives will not be repeated in the 'objective pack'. Alternatives for the collection:  module; kit; deck; collection; bundle, package, pack, set
 
-TODO:
+# TODO:
 * Define the use cases.
-** Creates a pack - Who?
-** Packs are added queried to add objectives to games.
-** Draft a pack.
-** Publish a pack.
+  * Creates a pack - Who?
+  * Packs are added queried to add objectives to games.
+  * Draft a pack.
+  * Publish a pack.
 
 # Database
 * objective_packs - the table containing the id, label, description, owner, created, updated, deleted
