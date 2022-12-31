@@ -8,6 +8,7 @@ I don't like overloading the term 'set' as that has specific meaning in computer
   * Packs are added queried to add objectives to games.
   * Draft a pack.
   * Publish a pack.
+* Figure out how to do an RLS for the 'published_at' criteria for everyone being able to read.
 
 # Database
 * objective_packs - the table containing the id, label, description, owner, created, updated, deleted
