@@ -1,10 +1,8 @@
-# Design
+# [[Use-Cases]]
 
-## [[Use-Cases]]
+# [[Security]]
 
-## [[Security]]
-
-## Database Schema
+# Database Schema
 Generated using DBeaver
 
 ![Public Schema](./public_schema.png)
