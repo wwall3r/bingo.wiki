@@ -74,6 +74,16 @@ docker logs -f supabase_db_bingo
 docker exec -t supabase_db_bingo sh -c "tail -f /var/log/postgresql/*"
 ```
 
+## Simulating a logged in user in psql
+```sql
+--SET request.jwt.claim.sub = 'MY USER ID';
+SET request.jwt.claim.sub = 'be7dd07d-47dd-4118-b28f-9a9709a9c779';
+SET ROLE authenticated;
+select auth.uid();
+select profile_id();
+select is_member_of('408957cc-06bc-42a6-a005-4d48693ce578');
+```
+
 # Trivia
 * Checkout and modify the wiki outside of github.com
   ```bash
