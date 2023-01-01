@@ -1,6 +1,6 @@
-## local developer locations
-1. [supabase](http://localhost:54323/project/default)
-1. [app](http://localhost:5173)
+## Locations
+1. [localhost supabase](http://localhost:54323/project/default)
+1. [localhost app](http://localhost:5173)
 
 # [supabase](https://github.com/supabase/)
 Supabase is a value add to a postgresql data store. 
