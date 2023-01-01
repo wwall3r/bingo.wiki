@@ -62,6 +62,10 @@ Supabase is a value add to a postgresql data store.
 ## databackup
 
 - Commit the changes `supabase db commit 'migration_name'`
+  ```
+  npx supabase db diff --schema public system --use-migra --file "add_objective_packs"
+  ```
+
 - Dump the data `scripts/data.sh dump`
 
 ## logs
