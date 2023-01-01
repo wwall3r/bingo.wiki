@@ -1,4 +1,4 @@
-## Locations
+# Locations
 1. [localhost supabase](http://localhost:54323/project/default)
 1. [localhost app](http://localhost:5173)
 
