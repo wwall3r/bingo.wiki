@@ -88,7 +88,7 @@ select is_member_of('408957cc-06bc-42a6-a005-4d48693ce578');
 ```
 
 # Trivia
-* Checkout and modify the wiki outside of github.com
+## Clone the wiki from github.com
   ```bash
   git clone https://github.com/wwall3r/bingo.wiki.git
   git clone git@github.com:wwall3r/bingo.wiki.git
