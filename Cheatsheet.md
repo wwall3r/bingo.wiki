@@ -1,3 +1,7 @@
+## local developer locations
+1. [supabase](http://localhost:54323/project/default)
+1. [app](http://localhost:5173)
+
 # [supabase](https://github.com/supabase/)
 Supabase is a value add to a postgresql data store. 
 * There are multiple repositories for [Supabase|https://github.com/supabase/]
@@ -41,11 +45,6 @@ Supabase is a value add to a postgresql data store.
    1. admin@email.com
    1. joe@email.com
    1. jane@email.com
-
-## local developer locations
-
-1. [supabase](http://localhost:54323/project/default)
-1. [app](http://localhost:5173)
 
 # Database
 
